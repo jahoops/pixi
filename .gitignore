@@ -1,0 +1,98 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# compiled output
+/dist
+/tmp
+/out-tsc
+
+# dependencies
+/node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Parcel
+.cache/*
+/lib
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+testem.log
+/typings
+
+# e2e
+/e2e/*.js
+/e2e/*.map
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Local environments, dependencies, and generated output
+.env
+.env.*
+!.env.example
+node_modules/
+bower_components/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+dist/
+build/
+coverage/
+*.log
+*.tmp
+*.cache
+
+# Local data, trained models, archives, and credentials
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.zip
+*.7z
+*.rar
+*.tar
+*.tgz
+*.gz
+*.db
+*.sqlite*
+*.pem
+*.key
+*.p12
+*.pfx
+
